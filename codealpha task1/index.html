@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SARAVANAN STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <script src="index.js"></script>
+    <!-- Logo Section -->
+    <div class="logo-container">
+        <img src="mylogo.jpg" alt="Store Logo" class="logo">
+    </div>
+
+    <!-- Store Name -->
+    <h1>🛍 SARAVANAN STORE 🛍</h1>
+
+    <!-- Product Section -->
+    <div class="products">
+        <!-- Product 1 -->
+        <div class="product">
+            <img src="dress.jpg" alt="Designer Dress">
+            <h3>Designer Dress</h3>
+            <p>Price: ₹2500</p>
+            <button onclick="addToCart('Designer Dress', 2500)">Add to Cart</button>
+        </div>
+        <!-- Product 2 -->
+        <div class="product">
+            <img src="handbag.jpg" alt="Handbag">
+            <h3>Handbag</h3>
+            <p>Price: ₹1500</p>
+            <button onclick="addToCart('Handbag', 1500)">Add to Cart</button>
+        </div>
+        <!-- Product 3 -->
+        <div class="product">
+            <img src="makeup.jpg" alt="Makeup Kit">
+            <h3>Makeup Kit</h3>
+            <p>Price: ₹1200</p>
+            <button onclick="addToCart('Makeup Kit', 1200)">Add to Cart</button>
+        </div>
+        <!-- Product 4 -->
+        <div class="product">
+            <img src="causal.jpg" alt="Casual Shoes">
+            <h3>Casual Shoes</h3>
+            <p>Price: ₹1800</p>
+            <button onclick="addToCart('Casual Shoes', 1800)">Add to Cart</button>
+        </div>
+        <!-- Product 5 -->
+        <div class="product">
+            <img src="sunglass.jpg" alt="Stylish Sunglasses">
+            <h3>Stylish Sunglasses</h3>
+            <p>Price: ₹800</p>
+            <button onclick="addToCart('Stylish Sunglasses', 800)">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Cart Section -->
+    <h2>Shopping Cart 🛒</h2>
+    <ul id="cart"></ul>
+    <p>Total: ₹<span id="total">0</span></p>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
